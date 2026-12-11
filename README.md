@@ -147,6 +147,16 @@ The `example-app/` folder contains a small Vite demo for checking availability, 
 
 ## API
 
+<!-- capgo-related-plugins:start -->
+## Related Capgo Plugins
+
+### Related & complementary Capgo plugins
+
+- [`@capgo/capacitor-bluetooth-low-energy`](https://github.com/Cap-go/capacitor-bluetooth-low-energy) ([docs](https://capgo.app/docs/plugins/bluetooth-low-energy/)) — Ultra-Wideband (UWB) centimeter-accurate peer distance and direction ranging. High-precision short-range spatial ranging complement to BLE/iBeacon proximity.
+- [`@capgo/capacitor-ibeacon`](https://github.com/Cap-go/capacitor-ibeacon) ([docs](https://capgo.app/docs/plugins/ibeacon/)) — Use `capacitor-ibeacon` for coarse room/zone BLE beacon proximity or `capacitor-uwb` for centimeter-accurate peer distance & direction ranging.
+
+<!-- capgo-related-plugins:end -->
+
 <docgen-index>
 
 * [`isAvailable()`](#isavailable)
