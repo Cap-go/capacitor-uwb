@@ -145,8 +145,6 @@ Full setup guides: [capgo.app/docs/plugins/uwb](https://capgo.app/docs/plugins/u
 
 The `example-app/` folder contains a small Vite demo for checking availability, exchanging session parameters, listening for ranging updates, and stopping sessions.
 
-## API
-
 <!-- capgo-related-plugins:start -->
 ## Related Capgo Plugins
 
@@ -156,6 +154,8 @@ The `example-app/` folder contains a small Vite demo for checking availability, 
 - [`@capgo/capacitor-ibeacon`](https://github.com/Cap-go/capacitor-ibeacon) ([docs](https://capgo.app/docs/plugins/ibeacon/)) — Use `capacitor-ibeacon` for coarse room/zone BLE beacon proximity or `capacitor-uwb` for centimeter-accurate peer distance & direction ranging.
 
 <!-- capgo-related-plugins:end -->
+
+## API
 
 <docgen-index>
 
